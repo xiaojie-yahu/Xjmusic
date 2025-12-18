@@ -7,11 +7,11 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		90D1E43C2EF1B13F0083C609 /* Xjmusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Xjmusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		909213E12EF1E3BE00C52406 /* Xjmusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Xjmusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		90D1E43E2EF1B13F0083C609 /* Xjmusic */ = {
+		909213E32EF1E3BE00C52406 /* Xjmusic */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Xjmusic;
 			sourceTree = "<group>";
@@ -19,7 +19,7 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		90D1E4392EF1B13F0083C609 /* Frameworks */ = {
+		909213DE2EF1E3BE00C52406 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -29,18 +29,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		90D1E4332EF1B13F0083C609 = {
+		909213D82EF1E3BE00C52406 = {
 			isa = PBXGroup;
 			children = (
-				90D1E43E2EF1B13F0083C609 /* Xjmusic */,
-				90D1E43D2EF1B13F0083C609 /* Products */,
+				909213E32EF1E3BE00C52406 /* Xjmusic */,
+				909213E22EF1E3BE00C52406 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		90D1E43D2EF1B13F0083C609 /* Products */ = {
+		909213E22EF1E3BE00C52406 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				90D1E43C2EF1B13F0083C609 /* Xjmusic.app */,
+				909213E12EF1E3BE00C52406 /* Xjmusic.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,64 +48,64 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		90D1E43B2EF1B13F0083C609 /* Xjmusic */ = {
+		909213E02EF1E3BE00C52406 /* Xjmusic */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 90D1E4472EF1B1410083C609 /* Build configuration list for PBXNativeTarget "Xjmusic" */;
+			buildConfigurationList = 909213EC2EF1E3BF00C52406 /* Build configuration list for PBXNativeTarget "Xjmusic" */;
 			buildPhases = (
-				90D1E4382EF1B13F0083C609 /* Sources */,
-				90D1E4392EF1B13F0083C609 /* Frameworks */,
-				90D1E43A2EF1B13F0083C609 /* Resources */,
+				909213DD2EF1E3BE00C52406 /* Sources */,
+				909213DE2EF1E3BE00C52406 /* Frameworks */,
+				909213DF2EF1E3BE00C52406 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				90D1E43E2EF1B13F0083C609 /* Xjmusic */,
+				909213E32EF1E3BE00C52406 /* Xjmusic */,
 			);
 			name = Xjmusic;
 			packageProductDependencies = (
 			);
 			productName = Xjmusic;
-			productReference = 90D1E43C2EF1B13F0083C609 /* Xjmusic.app */;
+			productReference = 909213E12EF1E3BE00C52406 /* Xjmusic.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		90D1E4342EF1B13F0083C609 /* Project object */ = {
+		909213D92EF1E3BE00C52406 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
-					90D1E43B2EF1B13F0083C609 = {
+					909213E02EF1E3BE00C52406 = {
 						CreatedOnToolsVersion = 26.2;
 					};
 				};
 			};
-			buildConfigurationList = 90D1E4372EF1B13F0083C609 /* Build configuration list for PBXProject "Xjmusic" */;
+			buildConfigurationList = 909213DC2EF1E3BE00C52406 /* Build configuration list for PBXProject "Xjmusic" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 90D1E4332EF1B13F0083C609;
+			mainGroup = 909213D82EF1E3BE00C52406;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 90D1E43D2EF1B13F0083C609 /* Products */;
+			productRefGroup = 909213E22EF1E3BE00C52406 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				90D1E43B2EF1B13F0083C609 /* Xjmusic */,
+				909213E02EF1E3BE00C52406 /* Xjmusic */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		90D1E43A2EF1B13F0083C609 /* Resources */ = {
+		909213DF2EF1E3BE00C52406 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -115,7 +115,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		90D1E4382EF1B13F0083C609 /* Sources */ = {
+		909213DD2EF1E3BE00C52406 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -125,7 +125,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		90D1E4452EF1B1410083C609 /* Debug */ = {
+		909213EA2EF1E3BF00C52406 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -187,7 +187,7 @@
 			};
 			name = Debug;
 		};
-		90D1E4462EF1B1410083C609 /* Release */ = {
+		909213EB2EF1E3BF00C52406 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -241,7 +241,7 @@
 			};
 			name = Release;
 		};
-		90D1E4482EF1B1410083C609 /* Debug */ = {
+		909213ED2EF1E3BF00C52406 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -285,7 +285,7 @@
 			};
 			name = Debug;
 		};
-		90D1E4492EF1B1410083C609 /* Release */ = {
+		909213EE2EF1E3BF00C52406 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -332,25 +332,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		90D1E4372EF1B13F0083C609 /* Build configuration list for PBXProject "Xjmusic" */ = {
+		909213DC2EF1E3BE00C52406 /* Build configuration list for PBXProject "Xjmusic" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				90D1E4452EF1B1410083C609 /* Debug */,
-				90D1E4462EF1B1410083C609 /* Release */,
+				909213EA2EF1E3BF00C52406 /* Debug */,
+				909213EB2EF1E3BF00C52406 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		90D1E4472EF1B1410083C609 /* Build configuration list for PBXNativeTarget "Xjmusic" */ = {
+		909213EC2EF1E3BF00C52406 /* Build configuration list for PBXNativeTarget "Xjmusic" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				90D1E4482EF1B1410083C609 /* Debug */,
-				90D1E4492EF1B1410083C609 /* Release */,
+				909213ED2EF1E3BF00C52406 /* Debug */,
+				909213EE2EF1E3BF00C52406 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 90D1E4342EF1B13F0083C609 /* Project object */;
+	rootObject = 909213D92EF1E3BE00C52406 /* Project object */;
 }
