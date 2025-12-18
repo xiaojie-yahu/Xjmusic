@@ -1,0 +1,9 @@
+
+# iOS / macOS certificates and provisioning profiles
+*.mobileprovision
+*.p12
+*.cer
+
+# Local packaging scripts (keep only on local machine)
+package_ios.sh
+package_macos.sh
