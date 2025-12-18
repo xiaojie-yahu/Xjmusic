@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'Xjmusic' in project 'Xjmusic' (no dependencies)
