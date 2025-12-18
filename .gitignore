@@ -7,3 +7,6 @@
 # Local packaging scripts (keep only on local machine)
 package_ios.sh
 package_macos.sh
+
+# Local editor settings
+.vscode/
