@@ -19,7 +19,7 @@ CONFIGURATION="Release"
 BUILD_DIR="build"
 ARCHIVE_DIR="${BUILD_DIR}/archive"
 APP_NAME="${PROJECT_NAME}.app"
-VERSION="1.0"
+VERSION="1.1"
 DMG_NAME="${PROJECT_NAME}-macOS-v${VERSION}.dmg"
 
 echo -e "${BLUE}========================================${NC}"
