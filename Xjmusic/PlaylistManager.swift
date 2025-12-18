@@ -16,8 +16,19 @@ class PlaylistManager: ObservableObject {
     // 默认API地址
     private let apiURL = "https://by.xiaojieyahu.top/playlists_api.php"
     
+    /// 本地缓存文件名
+    private let localCacheFileName = "playlists_cache.json"
+    
+    /// 本地缓存文件路径（Documents 目录）
+    private var localCacheURL: URL? {
+        FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first?
+            .appendingPathComponent(localCacheFileName)
+    }
+    
     init() {
-        // 启动时从服务器同步
+        // 启动时优先加载本地缓存
+        loadFromLocalCache()
+        // 然后再从服务器拉取最新数据并更新本地缓存
         syncFromServer()
     }
     
@@ -82,8 +93,14 @@ class PlaylistManager: ObservableObject {
     
     /// 删除歌单
     func deletePlaylist(_ playlist: Playlist) {
+        // 本地先删除
         playlists.removeAll { $0.id == playlist.id }
-        syncToServer()
+        
+        // 通知服务器删除该歌单及其中的所有歌曲
+        let items = [
+            URLQueryItem(name: "name", value: playlist.name)
+        ]
+        sendDeleteRequest(action: "deletePlaylist", queryItems: items)
     }
     
     /// 从歌单中删除歌曲
@@ -102,7 +119,12 @@ class PlaylistManager: ObservableObject {
                 }
             }
             
-            syncToServer()
+            // 通知服务器从对应歌单及"全部"歌单中删除这首歌
+            let items = [
+                URLQueryItem(name: "playlistName", value: playlist.name),
+                URLQueryItem(name: "audioURL", value: song.audioURL)
+            ]
+            sendDeleteRequest(action: "deleteSong", queryItems: items)
         }
     }
     
@@ -165,6 +187,74 @@ class PlaylistManager: ObservableObject {
     }
     
     // MARK: - 服务器同步功能
+    // 同时增加本地 JSON 缓存读写
+    
+    /// 调用后端删除接口（删除歌单或单曲）
+    private func sendDeleteRequest(action: String, queryItems: [URLQueryItem]) {
+        guard var components = URLComponents(string: apiURL) else { return }
+        var items = components.queryItems ?? []
+        items.append(URLQueryItem(name: "action", value: action))
+        items.append(contentsOf: queryItems)
+        components.queryItems = items
+        
+        guard let url = components.url else { return }
+        
+        var request = URLRequest(url: url)
+        request.httpMethod = "DELETE"
+        request.timeoutInterval = 10
+        
+        URLSession.shared.dataTask(with: request) { [weak self] data, response, error in
+            DispatchQueue.main.async {
+                if let error = error {
+                    self?.syncError = "删除失败: \(error.localizedDescription)"
+                    return
+                }
+                
+                guard let data = data,
+                      let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                      let success = json["success"] as? Bool,
+                      success == true else {
+                    self?.syncError = "服务器删除失败"
+                    return
+                }
+                
+                // 删除成功
+                self?.syncError = nil
+                self?.saveToLocalCache()
+            }
+        }.resume()
+    }
+    
+    /// 从本地缓存读取歌单
+    private func loadFromLocalCache() {
+        guard let url = localCacheURL,
+              FileManager.default.fileExists(atPath: url.path) else {
+            return
+        }
+        
+        do {
+            let data = try Data(contentsOf: url)
+            let decoded = try JSONDecoder().decode([Playlist].self, from: data)
+            playlists = decoded
+            ensureAllPlaylistExists()
+        } catch {
+            print("读取本地歌单缓存失败: \(error)")
+        }
+    }
+    
+    /// 将当前歌单写入本地缓存
+    private func saveToLocalCache() {
+        guard let url = localCacheURL else { return }
+        
+        do {
+            let encoder = JSONEncoder()
+            encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
+            let data = try encoder.encode(playlists)
+            try data.write(to: url, options: .atomic)
+        } catch {
+            print("写入本地歌单缓存失败: \(error)")
+        }
+    }
     
     /// 从服务器同步数据
     func syncFromServer() {
@@ -204,6 +294,8 @@ class PlaylistManager: ObservableObject {
                     // 直接用服务器数据替换本地数据
                     self?.playlists = decoded
                     self?.ensureAllPlaylistExists()
+                    // 同步成功后写入本地缓存
+                    self?.saveToLocalCache()
                 }
             }
         }.resume()
@@ -254,6 +346,8 @@ class PlaylistManager: ObservableObject {
                 
                 // 同步成功
                 self?.syncError = nil
+                // 将最新歌单写入本地缓存
+                self?.saveToLocalCache()
             }
         }.resume()
     }

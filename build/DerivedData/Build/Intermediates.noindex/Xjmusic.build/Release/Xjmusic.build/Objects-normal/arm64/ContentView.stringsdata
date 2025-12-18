@@ -1,0 +1,240 @@
+{
+  "source": "/Users/xiaojie/Documents/本地音乐/Xjmusic/Xjmusic/Xjmusic/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "XJ Music",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 256
+        }
+      },
+      {
+        "comment": "",
+        "key": "抖音音频提取播放器",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 260
+        }
+      },
+      {
+        "comment": "",
+        "key": "提取音频",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 302
+        }
+      },
+      {
+        "comment": "",
+        "key": "粘贴抖音链接...",
+        "location": {
+          "startingColumn": 62,
+          "startingLine": 314
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 314
+        }
+      },
+      {
+        "comment": "",
+        "key": "自动解析剪贴板",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 349
+        }
+      },
+      {
+        "comment": "",
+        "key": "粘贴",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 364
+        }
+      },
+      {
+        "comment": "",
+        "key": "清空",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 381
+        }
+      },
+      {
+        "comment": "",
+        "key": "提取中...",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 409
+        }
+      },
+      {
+        "comment": "",
+        "key": "提取音频",
+        "location": {
+          "startingColumn": 55,
+          "startingLine": 409
+        }
+      },
+      {
+        "comment": "",
+        "key": "我的歌单",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 458
+        }
+      },
+      {
+        "comment": "",
+        "key": "同步中",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 500
+        }
+      },
+      {
+        "comment": "",
+        "key": "重试",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 503
+        }
+      },
+      {
+        "comment": "",
+        "key": "已同步",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 506
+        }
+      },
+      {
+        "comment": "",
+        "key": "暂无歌单",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 565
+        }
+      },
+      {
+        "comment": "",
+        "key": "粘贴抖音链接，开始提取音频吧！",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 570
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld 首歌曲",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 620
+        }
+      },
+      {
+        "comment": "",
+        "key": "删除歌曲",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 1017
+        }
+      },
+      {
+        "comment": "",
+        "key": "取消",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 1018
+        }
+      },
+      {
+        "comment": "",
+        "key": "删除",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 1019
+        }
+      },
+      {
+        "comment": "",
+        "key": "确定要删除这首歌曲吗？",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1025
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld 首歌曲",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1063
+        }
+      },
+      {
+        "comment": "",
+        "key": "暂无歌曲",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1080
+        }
+      },
+      {
+        "comment": "",
+        "key": "提取抖音视频音频后会显示在这里",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1084
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1117
+        }
+      },
+      {
+        "comment": "",
+        "key": "关于",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1246
+        }
+      },
+      {
+        "comment": "",
+        "key": "XJ Music",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1198
+        }
+      },
+      {
+        "comment": "",
+        "key": "版本 1.0.0",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1203
+        }
+      },
+      {
+        "comment": "",
+        "key": "功能特点",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 1227
+        }
+      }
+    ]
+  },
+  "version": 1
+}

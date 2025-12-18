@@ -45,7 +45,7 @@ class AudioPlayerManager: NSObject, ObservableObject {
     @Published var currentTime: TimeInterval = 0
     @Published var duration: TimeInterval = 0
     @Published var playMode: PlayMode = .repeatAll  // 默认列表循环
-    @Published var enableSkipLast3Seconds: Bool = false // 是否启用“跳过最后3秒”，默认关闭，避免影响流畅度
+    @Published var enableSkipLast3Seconds: Bool = true // 是否启用“跳过最后3秒”，默认开启，强制截断最后3秒
     
     private var player: AVPlayer?
     private var timeObserver: Any?
